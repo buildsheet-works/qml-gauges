@@ -4,11 +4,11 @@ This document captures the design decisions, architecture rationale, and future 
 
 ## Project Context
 
-This library was extracted from [devdash](https://github.com/devdash-project/devdash), a custom automotive dashboard application built for a rock crawling buggy. The goal was to make the gauge components reusable for anyone building automotive or industrial instrument displays with Qt/QML.
+This library was extracted from [devdash](https://github.com/buildsheet-works/devdash), a custom automotive dashboard application built for a rock crawling buggy. The goal was to make the gauge components reusable for anyone building automotive or industrial instrument displays with Qt/QML.
 
 ### The DevDash Ecosystem
 
-All projects live under the `devdash-project` GitHub organization to show they're part of a cohesive system while being independently useful:
+All projects live under the `buildsheet-works` GitHub organization to show they're part of a cohesive system while being independently useful:
 
 - **devdash** - Main dashboard application (C++/QML on Jetson Orin Nano)
 - **haltech-mock** - Python library for simulating Haltech ECU CAN bus data
@@ -239,7 +239,7 @@ The explorer makes it easy to develop new components:
 
 ## References
 
-- devdash project: https://github.com/devdash-project/devdash
-- haltech-mock: https://github.com/devdash-project/haltech-mock
+- devdash project: https://github.com/buildsheet-works/devdash
+- haltech-mock: https://github.com/buildsheet-works/haltech-mock
 - Qt QML Module documentation: https://doc.qt.io/qt-6/qt-add-qml-module.html
 - Qt Quick Shapes: https://doc.qt.io/qt-6/qtquick-shapes-qmlmodule.html

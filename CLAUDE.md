@@ -4,16 +4,16 @@ This file provides context and guidelines for AI assistants working on this code
 
 ## Project Overview
 
-**qml-gauges** is a standalone QML component library for automotive and industrial gauge displays. Extracted from [devdash](https://github.com/devdash-project/devdash), a custom automotive dashboard for a rock crawling buggy running on Jetson Orin Nano.
+**qml-gauges** is a standalone QML component library for automotive and industrial gauge displays. Extracted from [devdash](https://github.com/buildsheet-works/devdash), a custom automotive dashboard for a rock crawling buggy running on Jetson Orin Nano.
 
 ### The DevDash Ecosystem
 
-All projects are part of the [devdash-project](https://github.com/devdash-project) organization:
+All projects are part of the [buildsheet-works](https://github.com/buildsheet-works) organization:
 
-- **[devdash](https://github.com/devdash-project/devdash)** - Main dashboard application (C++/QML on Jetson Orin Nano)
-- **[qml-gauges](https://github.com/devdash-project/qml-gauges)** - This library, standalone gauge components
-- **[devdash-haltech-mock](https://github.com/devdash-project/haltech-mock)** - Python library for simulating Haltech ECU CAN bus data (PyPI: `devdash-haltech-mock`)
-- **[devdash-mcp](https://github.com/devdash-project/devdash-mcp)** - MCP server for screenshot capture and AI tool integration
+- **[devdash](https://github.com/buildsheet-works/devdash)** - Main dashboard application (C++/QML on Jetson Orin Nano)
+- **[qml-gauges](https://github.com/buildsheet-works/qml-gauges)** - This library, standalone gauge components
+- **[devdash-haltech-mock](https://github.com/buildsheet-works/haltech-mock)** - Python library for simulating Haltech ECU CAN bus data (PyPI: `devdash-haltech-mock`)
+- **[devdash-mcp](https://github.com/buildsheet-works/devdash-mcp)** - MCP server for screenshot capture and AI tool integration
 
 ## Architecture
 
